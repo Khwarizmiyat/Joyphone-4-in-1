@@ -30,6 +30,9 @@ OkHttp : https://square.github.io/okhttp/
 يقرأ Joyphone حساسَي التسارع والجايروسكوب في هاتفك، ويرسل النتيجة عبر الواي فاي أو USB إلى برنامج صغير على ويندوز، فيعرض لألعابك يد Xbox 360 افتراضية. وتعمل معه أي لعبة تقبل يد Xbox.
 يوفر البرنامج درجة عالية من الواقعية
 
+
+لتحميل برنامج joyphone اضغط على الرابط ادناه
+
 **[⬇ نزّل أحدث إصدار](../../releases/latest)** .
 
 ### الأوضاع
@@ -131,6 +134,8 @@ OkHttp : https://square.github.io/okhttp/
 Joyphone reads your phone's accelerometer and gyroscope and sends the result over Wi-Fi or USB to a small Windows program, which presents a virtual Xbox 360 controller to your games. Any game that accepts an Xbox controller can use it.
 
 the app providing a high degree of realism .
+
+to download joyphone press the link below 
 
 **[⬇ Download the latest release](../../releases/latest)** 
 
