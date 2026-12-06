@@ -18,7 +18,8 @@
 
 **حوّل هاتف أندرويد إلى مقود سيارة أو يوك طيران أو مقود دراجة نارية أو يد تحكم لألعاب الكمبيوتر.**
 
-قبل البدء ومن باب نسب الفضل لاهله هذه بعض البرمجيات التي استخدمتها واضفتها للبرنامج 
+قبل البدء ومن باب نسب الفضل لاهله هذه بعض البرمجيات التي استخدمتها واضفتها للبرنامج
+
 Virtual Gamepad : https://github.com/yannbouteiller/vgamepad
 
 ViGEmClient : https://github.com/nefarius/ViGEmClient
@@ -31,7 +32,7 @@ OkHttp : https://square.github.io/okhttp/
 يوفر البرنامج درجة عالية من الواقعية
 
 
-لتحميل برنامج joyphone اضغط على الرابط ادناه
+## لتحميل برنامج joyphone اضغط على الرابط ادناه
 
 **[⬇ نزّل أحدث إصدار](../../releases/latest)** .
 
@@ -122,6 +123,7 @@ Joyphone برنامج مجاني مغلق المصدر — انظر ملف [LICE
 
 Before we begin—giving credit where it is due—here are some of the programs I have used and introduced to the project 
 
+
 Virtual Gamepad : https://github.com/yannbouteiller/vgamepad
 
 ViGEmClient : https://github.com/nefarius/ViGEmClient
@@ -135,7 +137,7 @@ Joyphone reads your phone's accelerometer and gyroscope and sends the result ove
 
 the app providing a high degree of realism .
 
-to download joyphone press the link below 
+## to download joyphone press the link below 
 
 **[⬇ Download the latest release](../../releases/latest)** 
 
