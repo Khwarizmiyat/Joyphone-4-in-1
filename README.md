@@ -95,12 +95,6 @@ OkHttp : https://square.github.io/okhttp/
 
 ### هل يحوي البرنامج على اي فيروسات ؟؟ , قطعا لا وان كنت تشعر بالشك فبامكانك ارسال الملفات الى موقع virusttottal للتاكد بنفسك 
 
- التحقق من الملف
-
-```
-certutil -hashfile Joyphone-Server-v7.22-win64.zip SHA256
-```
-قارن الناتج بملف `SHA256SUMS.txt` من الإصدار نفسه.
 
 ### الخصوصية
 
@@ -202,12 +196,7 @@ Default bindings:
   
  ### is the app contain any virus ??? totally no, and if you doubt you can check it by yourself by sending the files to virustottal  website
  
-### Verify your download
 
-```
-certutil -hashfile Joyphone-Server-v7.22-win64.zip SHA256
-```
-Compare the result with `SHA256SUMS.txt` from the same release.
 
 ### Privacy
 
